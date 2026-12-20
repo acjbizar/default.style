@@ -16,3 +16,7 @@ Put this in the ``head`` of your document:
 ```
 
 No, seriously: That is it.
+
+## License
+
+The stylesheet source, generated CSS, and project code are licensed under the [MIT License](LICENSE), as already declared in `package.json`. Third-party dependencies and externally referenced images and other materials retain their own terms.
